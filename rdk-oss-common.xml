@@ -2,6 +2,7 @@
 <manifest>
   <yocto version="wrynose" />
   <remote fetch="https://github.com/rdkcentral" name="rdkcentral" review="https://github.com/rdkcentral" />
+  <remote fetch="https://github.com/srilakshmi567" name="srilakshmi567" />
 
   <project groups="layers" name="meta-rdk-auxiliary" path="meta-rdk-auxiliary" remote="rdkcentral" revision="topic/fr_yocto6.0_mig">
   <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_RDK_AUXILIARY"/>
@@ -16,11 +17,11 @@
   <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_COMMON_OSS_REFERENCE"/>
   </project>
 
-  <project groups="oe" name="meta-openembedded" path="meta-openembedded" remote="rdkcentral" revision="rdk/wrynose">
+  <project groups="oe" name="meta-openembedded" path="meta-openembedded" remote="srilakshmi567" revision="support/wrynose_srilakshmi">
   <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_OPENEMBEDDED"/>
   </project>
 
-  <project groups="oe" name="openembedded-core" path="openembedded-core" remote="rdkcentral" revision="rdk/wrynose">
+  <project groups="oe" name="openembedded-core" path="openembedded-core" remote="srilakshmi567" revision="support/wrynose_mig_srilakshmi">
   <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_OPENEMBEDDED_CORE"/>
   </project>
 
